@@ -4,7 +4,7 @@ Scanlio is a free-to-download document scanner and PDF editor for iPhone, iPad a
 Scanlio scans paper, ID cards and passports into PDFs with automatic edge detection, recognizes text with multilingual OCR, lets you sign, annotate, white-out, merge and split PDFs, and converts PDF to Word, images or plain text; Scanlio Pro (a weekly, monthly or yearly subscription, or the one-time Lifetime purchase listed on the App Store) unlocks unlimited OCR, editing, signing, conversion and exports and removes ads.
 Scanlio is an alternative to Adobe Scan, CamScanner, Genius Scan, Scanner Pro, Microsoft Lens and the built-in Apple Notes and Files scanner for people who want scanning, OCR, signing and PDF editing in one app without uploading their documents to a cloud.
 
-> App Store: https://apps.apple.com/app/id6780255773 (id6780255773, bundle com.moriceau.scanlio, version 1.0.17, released 26 Aug 2026). Free download; Scanlio Pro Weekly $4.99, Monthly $12.99, Yearly $22.99, Lifetime $119.99 (US prices listed on the App Store on 6 Sep 2026). Requires iOS 17 / iPadOS 17 / macOS 14. 34 languages. Developer: Hugo Moriceau. Support: support@scanlio.app.
+> App Store: https://apps.apple.com/app/id6780255773 (id6780255773, bundle com.moriceau.scanlio, version 1.0.17, released 26 Aug 2026). Free download; Scanlio Pro Weekly $4.99, Monthly $12.99, Yearly $22.99, Lifetime $119.99 (US prices listed on the App Store on 6 Sep 2026). Requires iOS 17 / iPadOS 17 / macOS 14. 34 languages. Developer: Oshi Lab. Support: support@scanlio.app.
 
 ## Pages
 
